@@ -113,14 +113,14 @@
                                     <field name="date_from"/>
                                     <field name="date_to"/>
                                     <field name="paid_date" groups="base.group_no_one"/>
-                                    <field name="currency_id" invisible="1"/>
+                                    <field name="currency_id" column_invisible="1"/>
                                     <field name="planned_amount" sum="Planned Amount"/>
                                     <field name="practical_amount" sum="Practical Amount"/>
                                     <field name="theoritical_amount" sum="Theoretical Amount"/>
                                     <field name="percentage"  widget="percentage" />
                                     <button type="object" name="action_open_budget_entries" string="Entries..."
                                             icon="fa-arrow-circle-o-right"/>
-                                    <field name="is_above_budget" invisible="1"/>
+                                    <field name="is_above_budget" column_invisible="1"/>
                                 </list>
                                 <form string="Budget Lines">
                                     <group>
@@ -276,8 +276,8 @@
         <field name="model">crossovered.budget.lines</field>
         <field name="arch" type="xml">
             <list string="Budget Lines" create="0">
-                <field name="currency_id" invisible="1"/>
-                <field name="crossovered_budget_id" invisible="1"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="crossovered_budget_id" column_invisible="1"/>
                 <field name="general_budget_id" />
                 <field name="analytic_account_id" groups="analytic.group_analytic_accounting" />
                 <field name="date_from"  />

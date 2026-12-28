@@ -86,7 +86,7 @@
                                 <field name="name"/>
                                 <field name="code"/>
                                 <field name="category_id"/>
-                                <field name="sequence" invisible="1"/>
+                                <field name="sequence" column_invisible="1"/>
                                 <field name="register_id"/>
                             </list>
                         </field>
@@ -133,7 +133,7 @@
             <list string="Salary Rule Categories">
                 <field name="name"/>
                 <field name="code"/>
-                <field name="parent_id" invisible="1"/>
+                <field name="parent_id" column_invisible="1"/>
             </list>
         </field>
     </record>
@@ -265,7 +265,7 @@
                 <field name="name"/>
                 <field name="code"/>
                 <field name="category_id"/>
-                <field name="sequence" invisible="1"/>
+                <field name="sequence" column_invisible="1"/>
                 <field name="register_id"/>
             </list>
         </field>
@@ -314,7 +314,7 @@
             <list string="Salary Rules">
                 <field name="name"/>
                 <field name="code"/>
-                <field name="category_id" invisible="True"/>
+                <field name="category_id" column_invisible="1"/>
                 <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
             </list>
         </field>
